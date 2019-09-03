@@ -1,4 +1,3 @@
-## Window
 Keyboard can be used as following example.
 ```c++
 Window.setFullscreenBorderless();
