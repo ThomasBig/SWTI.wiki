@@ -1,4 +1,3 @@
-# Keyboard
 Checks keys of keyboard or mouse. Get, getPressed, getReleased
 
 ```c++
