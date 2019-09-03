@@ -1,4 +1,3 @@
-# Mouse
 Cursor can be used as following example.
 ```c++
 int mx = Mouse.getColumns();
