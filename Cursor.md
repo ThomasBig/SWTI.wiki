@@ -1,4 +1,4 @@
-Cursor writes in console window all text. Most important functions are SetPosition, SetColor, clearScreen. 
+Cursor writes in console window all text. You can change its position and color.
 
 ![Cursor showcase](https://i.imgur.com/yPnCwQG.gif)
 
