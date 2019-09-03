@@ -1,4 +1,6 @@
-Cursor is used to prints text on screen. You can change the
+Cursor is used to prints text on screen. You can change the position and color of cursor.
+
+![Cursor showcase](https://i.imgur.com/yPnCwQG.gif)
 
 It can change color to one of the following 16 different colors.
 ![cursor colors](https://i.imgur.com/WDbGTLZ.png)
