@@ -1,4 +1,3 @@
-# Cursor
 Cursor is used to prints text on screen. You can change the
 
 It can change color to one of the following 16 different colors.
