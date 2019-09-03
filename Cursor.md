@@ -2,6 +2,28 @@ Cursor is used to prints text on screen. You can change the position and color o
 
 ![Cursor showcase](https://i.imgur.com/yPnCwQG.gif)
 
+This showcase was created using following code
+```c++
+#include <iostream>
+#include "swti/swti.cpp"
+
+const Color colors[] = {BLACK, BLUE, GREEN, CYAN, RED, MAGENTA, YELLOW, LIGHTGRAY,
+  DARKGRAY, LIGHTBLUE, LIGHTGREEN, LIGHTCYAN, LIGHTRED, LIGHTMAGENTA, LIGHTYELLOW, WHITE};
+
+int main()
+{
+  Cursor.setFontSize(50);
+  Window.hideBlinking();
+  for (int i = 0; i < 16; i++)
+  {
+    Cursor.setColor(colors[i]);
+    Cursor.setPosition(rand() % 20, rand() % 5);
+    std::cout << "Colorful text" << std::endl;
+    Sleep(500);
+  }
+}
+```
+
 It can change color to one of the following 16 different colors.
 ![cursor colors](https://i.imgur.com/WDbGTLZ.png)
 
