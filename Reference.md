@@ -1,1 +1,0 @@
-Hello! [Wiki](adress) is hosted on readthedocs.

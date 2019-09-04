@@ -1,0 +1,1 @@
+Hello! [Wiki](https://thomasbig.github.io/SWTI/) is hosted on github pages. You should take a look.
